@@ -54,12 +54,12 @@ modules:
       - type: file
         url: https://cdn.devolutions.net/download/Linux/RDM/2026.3.3.3/RemoteDesktopManager_2026.3.3.3_amd64.deb
         dest-filename: RemoteDesktopManager.deb
-        sha256: 3442844fc99e0d853b5044918f8bc7896ca6e0712ea748631f45af34c5e8ef64
+        sha256: c1f2c6ac611928b34b1e0fb1a4d4815b7024b210e26c43e17636e8a2dd158b6a
         only-arches:
           - x86_64
       - type: file
         url: https://cdn.devolutions.net/download/Linux/RDM/2026.3.3.3/RemoteDesktopManager_2026.3.3.3_arm64.deb
         dest-filename: RemoteDesktopManager.deb
-        sha256: f9aa3aaa2b7983c14d3932be4c5c81e59382d67cac2ea01fd74aea4a2124488c
+        sha256: 03bd27b4c893e5c68a6f26b24aa0f5a5d79bd13dfa149ed0c2d65b06f0ae23b3
         only-arches:
           - aarch64
