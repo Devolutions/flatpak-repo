@@ -16,6 +16,7 @@ finish-args:
   - --talk-name=org.freedesktop.secrets
   - --talk-name=org.freedesktop.Notifications
   - --talk-name=org.freedesktop.Flatpak
+  - --talk-name=org.gnome.Mutter.IdleMonitor
   - --filesystem=~/.rdm:create
   - --filesystem=xdg-run/keyring
   - --env=SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
