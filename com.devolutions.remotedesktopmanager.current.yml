@@ -83,14 +83,14 @@ modules:
       - install -D bin/remotedesktopmanager ${FLATPAK_DEST}/bin/remotedesktopmanager
     sources:
       - type: file
-        url: https://cdn.devolutions.net/download/Linux/RDM/2027.1.0.5/RemoteDesktopManager_2027.1.0.5_amd64.deb
+        url: https://cdn.devolutions.net/download/Linux/RDM/2027.1.1.1/RemoteDesktopManager_2027.1.1.1_amd64.deb
         dest-filename: RemoteDesktopManager.deb
-        sha256: fd6bc4ac58fde7e12ab358828ac86457da1f2db4d8a1b7fd6d778cb0f0c28c11
+        sha256: 5899f5bdd21679d0637b9f2df13bd5df01ded4057decfd7dde0c976487654503
         only-arches:
           - x86_64
       - type: file
-        url: https://cdn.devolutions.net/download/Linux/RDM/2027.1.0.5/RemoteDesktopManager_2027.1.0.5_arm64.deb
+        url: https://cdn.devolutions.net/download/Linux/RDM/2027.1.1.1/RemoteDesktopManager_2027.1.1.1_arm64.deb
         dest-filename: RemoteDesktopManager.deb
-        sha256: 0b38bc4d3e77bd587daa2c4f99fa481fdb25e70446c99d48b5aab337b785c128
+        sha256: 0d620c8a0a09a9e9b6153972e2a20561a690e60dea5c3da87767412c43890f69
         only-arches:
           - aarch64
